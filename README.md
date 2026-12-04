@@ -1,6 +1,6 @@
 # Instituto Odontológico Mãe & Filhas
 
-Site da Dra. Simone Lacerda (Itaquera, São Paulo). HTML único, sem build e sem dependências, com imagens embutidas.
+Site da Dra. Simone Lacerda (Itaquera, São Paulo). HTML único, sem build, com as imagens na mesma pasta (logo.png, recepcao.webp, balanco.webp, implante.webp). Envie todos os arquivos juntos.
 
 ## Publicar no GitHub Pages
 1. Crie um repositório público e envie estes arquivos para a raiz da branch `main`.
